@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #D4AF37;
+  --color-charcoal: #050505;
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-cinzel);
+}
+
+@layer utilities {
+  .luxury-glass {
+    background: rgba(10, 10, 10, 0.55);
+    background: rgba(255, 255, 255, 0.1); /* Bardzo jasne, przezroczyste tło */
+    backdrop-filter: blur(28px) saturate(180%); /* Silny blur */
+    border: 1px solid rgba(255, 255, 255, 0.15); /* Cienka, jasna ramka */
+  }
+
+  .text-metadata {
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+}
